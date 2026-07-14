@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Danno — Be first to apply</title>
+<meta name="description" content="Danno finds roles that fit you the moment they go live and hands you a ready-to-send resume before the applicant pile grows. Get early access.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-inner">
+    <a href="#top" class="logo">danno</a>
+    <nav class="nav-links">
+      <a href="#how">How it works</a>
+      <a href="#subscribe" class="btn btn-small">Get early access</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero" id="top">
+    <div class="hero-inner">
+      <p class="eyebrow">Now accepting early access requests</p>
+      <h1>First to know.<br>First to apply.</h1>
+      <p class="hero-sub">
+        Danno finds roles that fit you the moment they go live, and hands you
+        a ready-to-send resume tailored to that exact job — before the
+        applicant pile even starts to grow. Being early is the advantage.
+        Danno makes sure you always are.
+      </p>
+      <div class="hero-cta">
+        <a href="#subscribe" class="btn btn-primary">Get early access</a>
+        <span class="hero-note">Free during early access</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="why">
+    <div class="section-inner narrow">
+      <h2>Most jobs are gone before you even see them.</h2>
+      <p>
+        The bulk of applicants show up in the first two days a role is
+        posted. By the time you stumble across a listing, write a resume
+        for it, and hit submit, a shortlist is already forming — without
+        you on it. Danno closes that gap, so you're early instead of late.
+      </p>
+    </div>
+  </section>
+
+  <section class="how" id="how">
+    <div class="section-inner">
+      <h2 class="center">How it works</h2>
+      <div class="steps">
+        <div class="step">
+          <span class="step-num">1</span>
+          <h3>Spot it first</h3>
+          <p>Danno is watching for roles that fit you, day and night — so
+          you hear about them before the crowd does.</p>
+        </div>
+        <div class="step">
+          <span class="step-num">2</span>
+          <h3>Show up ready</h3>
+          <p>A resume tailored to that exact role is waiting for you.
+          No blank page, no last-minute scramble.</p>
+        </div>
+        <div class="step">
+          <span class="step-num">3</span>
+          <h3>Apply with confidence</h3>
+          <p>Every resume is checked for accuracy before it reaches you —
+          moving fast never means sending something sloppy.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="features">
+    <div class="section-inner">
+      <div class="feature-grid">
+        <div class="feature">
+          <h3>Never miss an opening</h3>
+          <p>Round-the-clock watching means you find out early, not days
+          later when everyone else already has.</p>
+        </div>
+        <div class="feature">
+          <h3>Never start from zero</h3>
+          <p>A tailored resume is ready the moment you decide to apply —
+          no rewriting from scratch, every time.</p>
+        </div>
+        <div class="feature">
+          <h3>Never look careless</h3>
+          <p>Quality checks catch mistakes before a hiring manager ever
+          sees them, so speed doesn't cost you polish.</p>
+        </div>
+        <div class="feature">
+          <h3>Never lose track</h3>
+          <p>Every role and every application lives in one place, so
+          nothing slips through the cracks.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="subscribe" id="subscribe">
+    <div class="section-inner narrow center">
+      <h2>Be first in line for Danno.</h2>
+      <p class="sub">Early access is limited while we onboard the first
+      group of job seekers.</p>
+
+      <form id="subscribe-form" class="subscribe-form">
+        <input type="email" name="email" placeholder="you@email.com" required aria-label="Email address">
+        <button type="submit" class="btn btn-primary">Get early access</button>
+      </form>
+      <p id="subscribe-success" class="subscribe-success" hidden>
+        You're on the list — we'll be in touch soon.
+      </p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="section-inner center">
+    <p>&copy; 2026 Danno. Built for people who don't want to finish last.</p>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('subscribe-form').addEventListener('submit', function (e) {
+    e.preventDefault();
+    this.hidden = true;
+    document.getElementById('subscribe-success').hidden = false;
+  });
+</script>
+
+</body>
+</html>
